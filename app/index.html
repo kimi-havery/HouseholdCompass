@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家計コンパス — 日本の家庭のための家計サイト</title>
+<meta name="description" content="総務省「家計調査」2025年の平均をもとに、月予算・家計簿・貯蓄目標をひとつの場所で整える、日本の家庭のためのオフライン家計サイト。勤労者世帯の可処分所得は公表値 532,408円。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <p class="kicker">Kakeibo · Household Budget</p>
+      <h1>家計コンパス<span class="en">HOUSEHOLD COMPASS — A BUDGET SITE FOR JAPANESE HOUSEHOLDS</span></h1>
+      <p>総務省「家計調査」2025年の平均を出発点に、月予算・家計簿・貯蓄の目標をひとつの場所で整えます。オフラインで動き、記録はこのブラウザの中だけに保存されます。</p>
+    </div>
+    <nav id="side-nav" aria-label="サイト内の移動">
+      <a href="#/overview" data-page="overview"><span class="no">01</span>月度收支<span class="en">Overview</span></a>
+      <a href="#/planner" data-page="planner"><span class="no">02</span>予算プラン<span class="en">Planner</span></a>
+      <a href="#/categories" data-page="categories"><span class="no">03</span>支出の内訳<span class="en">Breakdown</span></a>
+      <a href="#/ledger" data-page="ledger"><span class="no">04</span>家計簿<span class="en">Ledger</span></a>
+      <a href="#/savings" data-page="savings"><span class="no">05</span>貯蓄の目標<span class="en">Savings</span></a>
+      <a href="#/seasons" data-page="seasons"><span class="no">06</span>一年の波<span class="en">Seasons</span></a>
+      <a href="#/tips" data-page="tips"><span class="no">07</span>見直しのコツ<span class="en">Tips</span></a>
+      <a href="#/sources" data-page="sources"><span class="no">08</span>出典と方法<span class="en">Sources</span></a>
+    </nav>
+  </aside>
+  <div class="main">
+    <main class="content" id="view"></main>
+    <footer>
+      <p>家計コンパス — 数字の出典は総務省統計局「家計調査」2025年ほか、<a href="#/sources">出典と方法</a>に記載。個別の家計への助言ではなく、一般的な情報提供です。</p>
+    </footer>
+  </div>
+</div>
+<script src="figures.js"></script>
+<script src="draw.js"></script>
+<script src="store.js"></script>
+<script src="calc.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>
